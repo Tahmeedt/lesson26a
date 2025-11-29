@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Inheritance Example</title>
+    <style>
+        body {
+    font-family: cursive;
+    padding: 20px;
+    background: #f2f2f2;
+}
+
+#output {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+    </style>
+</head>
+
+<body>
+    <h1>Classes</h1>
+
+    <div id="output"></div>
+
+    <script>
+        // Parent class
+            class Person {
+                constructor(name, age) {
+                    this.name = name;
+                    this.age = age;
+                }
+
+                // Instance method
+                getDetails() {
+                    return `Name: ${this.name}, Age: ${this.age}`;
+                }
+
+                // Static method
+                static hello() {
+                    return "Hello, my name is Tahmeed";
+                }
+            }
+
+            document.getElementById("output").innerHTML =  Person.hello();
+
+    </script>
+</body>
+
+</html>
